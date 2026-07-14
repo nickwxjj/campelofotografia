@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfólio — Campelo Fotografia de Casamentos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-name">Campelo</span> Fotografia de Casamentos</a>
+      <nav class="nav-menu">
+        <a href="index.html#home">Home</a>
+        <a href="portfolio.html">Portfólio</a>
+        <a href="index.html#pacotes">Pacotes</a>
+        <a href="index.html#contato">Contato</a>
+      </nav>
+      <a class="btn-primary" href="index.html#contato">Agendar</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="portfolio-hero">
+      <div class="container">
+        <h1>Portfólio de Casamentos</h1>
+        <p>Veja álbuns organizados por casal — imagens selecionadas que contam histórias reais com sensibilidade e estética.</p>
+      </div>
+    </section>
+
+    <section class="container">
+      <div id="albums" class="albums-grid">
+        <!-- Album cards injected by JS -->
+      </div>
+    </section>
+
+    <!-- Lightbox modal -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <div class="lightbox-inner">
+        <div class="lightbox-slider">
+          <button id="prev" class="lightbox-nav">‹</button>
+          <img id="lightbox-img" src="" alt="" />
+          <button id="next" class="lightbox-nav">›</button>
+        </div>
+        <aside class="lightbox-side">
+          <h3 id="lightbox-title"></h3>
+          <p id="lightbox-desc"></p>
+          <div id="thumbs" class="thumbs-grid"></div>
+        </aside>
+      </div>
+      <button id="close" class="lightbox-close">✕</button>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Campelo Fotografia • Memórias do seu casamento</p>
+      <p>© 2026</p>
+    </div>
+  </footer>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
